@@ -1,0 +1,17 @@
+{
+  "name": "competitor-tracker-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "diff": "^7.0.0",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3",
+    "playwright": "^1.50.1"
+  }
+}
